@@ -77,11 +77,11 @@ export async function onRequestPost(context) {
       replyTo: email
     });
     if (!result.sent) {
-      return jsonResponse({ error: 'Email is not configured on this site yet. Please write to hello@flyfitjags.foundation.' }, 503);
+      return jsonResponse({ error: 'Email is not configured on this site yet. Please write to flyfitjags@gmail.com.' }, 503);
     }
   } catch (err) {
     console.error('contact form send failed:', String((err && err.message) || err));
-    return jsonResponse({ error: 'We could not send that just now. Please email hello@flyfitjags.foundation.' }, 502);
+    return jsonResponse({ error: 'We could not send that just now. Please email flyfitjags@gmail.com.' }, 502);
   }
 
   return jsonResponse({ ok: true });
