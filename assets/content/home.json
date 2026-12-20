@@ -8,14 +8,14 @@
     "give": "Give",
     "support": "Need Support?",
     "donateLabel": "Donate Now",
-    "donateUrl": "[[DONATE_URL]]"
+    "donateUrl": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
   },
   "hero": {
     "headline": "Every Child Deserves a Chance to Play.",
     "subhead": "Empowering young athletes through access, opportunity, and community.",
     "ctaPrimary": "Donate Now",
     "ctaSecondary": "Apply for Support",
-    "ctaPrimaryUrl": "[[DONATE_URL]]",
+    "ctaPrimaryUrl": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00",
     "ctaSecondaryUrl": "#connect"
   },
   "mission": {
@@ -33,7 +33,7 @@
     "cta": "Support the Euro Trip",
     "artWord": "EURO TRIP",
     "artYear": "2028",
-    "ctaUrl": "[[DONATE_URL]]"
+    "ctaUrl": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
   },
   "give": {
     "eyebrow": "Make an Impact",
@@ -45,28 +45,28 @@
         "name": "Fuel the Hustle",
         "body": "Provides essential hydration and nutritious snacks for a squad during an intensive team training session.",
         "cta": "Donate $25",
-        "url": "[[DONATE_URL_25]]"
+        "url": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
       },
       {
         "amount": "$50",
         "name": "Gear Up",
         "body": "Covers the complete cost of a high-performance home/away uniform set including safety padding.",
         "cta": "Donate $50",
-        "url": "[[DONATE_URL_50]]"
+        "url": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
       },
       {
         "amount": "$100",
         "name": "Season Pass",
         "body": "Sponsors a full season registration fee and regional travel expenses for one deserving local athlete.",
         "cta": "Donate $100",
-        "url": "[[DONATE_URL_100]]"
+        "url": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
       },
       {
         "amount": "Custom",
         "name": "Impact Pro",
         "body": "Choose your own amount. Every contribution removes major systemic barriers and builds champions for years to come.",
         "cta": "Donate Any Amount",
-        "url": "[[DONATE_URL_CUSTOM]]"
+        "url": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
       }
     ]
   },

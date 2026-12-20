@@ -10,8 +10,8 @@
 
    Graceful fallback: if the JSON is missing or a field isn't in it, the
    static HTML stays exactly as written — a bad content file can never
-   blank a page or break a link. That is also why placeholder markers like
-   [[DONATE_URL]] are safe to leave in the JSON: they fail the href test,
+   blank a page or break a link. That is also why unfilled placeholder markers
+   are safe to leave in the JSON: they fail the href test,
    so the button keeps whatever the HTML says until a real URL is set.
 
    IMPORTANT FOR ANYONE EDITING COPY BY HAND:
