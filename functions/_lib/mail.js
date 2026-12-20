@@ -24,7 +24,7 @@ export async function sendMail(env, { subject, html, text, replyTo }) {
   if (!env.RESEND_API_KEY) return { sent: false, reason: 'not-configured' };
 
   const from = env.MAIL_FROM || 'Fly Fit Jags <onboarding@resend.dev>';
-  const to = String(env.MAIL_TO || 'hello@flyfitjags.foundation')
+  const to = String(env.MAIL_TO || 'flyfitjags@gmail.com')
     .split(',').map((s) => s.trim()).filter(Boolean);
 
   const payload = { from, to, subject, html };
