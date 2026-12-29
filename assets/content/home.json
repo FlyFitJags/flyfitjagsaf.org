@@ -39,10 +39,10 @@
   "give": {
     "eyebrow": "Make an Impact",
     "headline": "Join the Team. Make an Impact.",
-    "body": "It costs $4,000 to fully fund one youth athlete for a year. That covers tuition, extra training, gear (athletic clothing and shoes), uniform, and travel. Our 2027 goal is $100,000, which funds about 25 athletes. Every contribution directly funds sports access, equipment, and character-building opportunities.",
+    "body": "It costs $4,000 to fully fund one youth athlete for a year. That covers tuition, individual training, gear (athletic clothing and shoes), uniform, and travel. Our 2027 goal is $100,000, which funds about 25 athletes. Every contribution directly funds sports access, equipment, and character-building opportunities.",
     "costAmount": "$4,000",
     "costTitle": "One athlete, one year",
-    "costBody": "Fully funds one youth athlete for a year, covering tuition, extra training, gear (athletic clothing and shoes), uniform, and travel.",
+    "costBody": "Fully funds one youth athlete for a year, covering tuition, individual training, gear (athletic clothing and shoes), uniform, and travel.",
     "goalAmount": "$100,000",
     "goalTitle": "2027 scholarship goal",
     "goalBody": "Funds about 25 youth athletes for a full year across Ocala and Marion County.",
@@ -108,7 +108,7 @@
       {
         "amount": "$1,000",
         "name": "Community Partner",
-        "body": "Supports youth athlete scholarships for tuition, extra training, gear (athletic clothing and shoes), uniform, and travel.",
+        "body": "Supports youth athlete scholarships for tuition, individual training, gear (athletic clothing and shoes), uniform, and travel.",
         "cta": "Sponsor $1,000",
         "url": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
       },
