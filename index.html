@@ -112,6 +112,34 @@ h2.display .accent{color:var(--gold)}
   padding-left:1.6rem;margin:2.6rem 0;max-width:52ch;
 }
 
+/* ---------- founder story ---------- */
+.founder{background:var(--card-2)}
+.founder-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:clamp(34px,4.6vw,68px);max-width:860px;
+}
+.founder-card h2.display{font-size:clamp(2rem,4.8vw,3.6rem)}
+.founder-card .lead{max-width:62ch}
+.founder-card .lead + .lead{margin-top:1.15rem}
+.founder .pull{
+  font-family:var(--display);font-weight:700;font-size:clamp(1.25rem,2.6vw,1.85rem);
+  line-height:1.35;color:var(--white);border-left:4px solid var(--gold);
+  padding-left:1.6rem;margin:2.2rem 0;max-width:52ch;
+}
+.founder-sign{
+  display:flex;align-items:center;gap:.9rem;margin-top:2.2rem;
+}
+.founder-sign .mark{
+  height:48px;width:48px;border-radius:14px;background:var(--gold);color:#111;
+  display:grid;place-items:center;font-family:var(--display);font-weight:900;
+  font-size:1.05rem;letter-spacing:-.04em;flex-shrink:0;
+}
+.founder-sign .who{
+  font-family:var(--display);font-weight:800;font-size:1.02rem;letter-spacing:-.01em;
+}
+.founder-sign .role{display:block;color:var(--gold);font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-top:.2rem}
+.founder .btn{margin-top:2rem}
+
 /* ---------- journey ---------- */
 .journey{background:var(--card-2)}
 .journey-inner{
@@ -310,6 +338,7 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.1);padding
 
     <nav id="mainNav">
       <a class="navlink" href="#mission" data-cms-field="nav.mission">The Mission</a>
+      <a class="navlink" href="#story" data-cms-field="nav.story">Our Story</a>
       <a class="navlink" href="#journey" data-cms-field="nav.journey">The Journey</a>
       <a class="navlink" href="#give" data-cms-field="nav.give">Give</a>
       <a class="navlink" href="#sponsor" data-cms-field="nav.sponsor">Sponsor</a>
@@ -344,6 +373,26 @@ footer{background:var(--black);border-top:1px solid rgba(255,255,255,.1);padding
     <p class="lead" data-cms-field="mission.body">We believe that financial barriers should never sideline potential. Fly Fit Jags Athletic Foundation provides the access, equipment, and community support necessary for every young athlete to build character and chase greatness.</p>
     <p class="pull" data-cms-field="mission.pull">Confidence. Teamwork. Character. We aren't just building athletes; we're building the community of tomorrow.</p>
     <a class="btn btn-gold" href="#connect" data-cms-field="mission.cta" data-cms-link="mission.ctaUrl">Apply for Support</a>
+  </div>
+</section>
+
+<!-- ============ FOUNDER STORY ============ -->
+<section class="founder" id="story">
+  <div class="wrap">
+    <div class="founder-card">
+      <p class="eyebrow" data-cms-field="founder.eyebrow">Our Founder's Story</p>
+      <h2 class="display" data-cms-field="founder.headline">Someone Believed in Me. Now It's My Turn.</h2>
+      <p class="pull" data-cms-field="founder.pull">Without that opportunity, I don't know where I'd be today.</p>
+      <p class="lead" data-cms-field="founder.body1">Growing up, I was given the opportunity to be a sponsored athlete. Someone believed in me before I believed in myself. Without that opportunity, I don't know where I'd be today.</p>
+      <p class="lead" data-cms-field="founder.body2">As a mom, I'm able to give that same opportunity to my son. I watch him light up when he steps onto the field. I also realize not many parents have that same opportunity with their children. I think about the kids sitting on the sidelines, hoping for a chance to play.</p>
+      <p class="lead" data-cms-field="founder.body3">I wanted to be that bridge for them, because no child should have to give up on their dreams because of financial barriers. Please join me. It costs $4,000 to fully fund one athlete's year, and together we can help the next child say yes.</p>
+      <div class="founder-sign">
+        <!-- Foundation logo file is not in the repo yet; keep the same FFJ mark used in the header. -->
+        <span class="mark" aria-hidden="true">FFJ</span>
+        <div class="who"><span data-cms-field="founder.signature">Suly Valdes</span><span class="role" data-cms-field="founder.role">Founder</span></div>
+      </div>
+      <a class="btn btn-gold" href="#give" data-cms-field="founder.cta" data-cms-link="founder.ctaUrl">Join Me</a>
+    </div>
   </div>
 </section>
 

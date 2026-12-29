@@ -4,6 +4,7 @@
   },
   "nav": {
     "mission": "The Mission",
+    "story": "Our Story",
     "journey": "The Journey",
     "give": "Give",
     "sponsor": "Sponsor",
@@ -26,6 +27,18 @@
     "pull": "Confidence. Teamwork. Character. We aren't just building athletes; we're building the community of tomorrow.",
     "cta": "Apply for Support",
     "ctaUrl": "#connect"
+  },
+  "founder": {
+    "eyebrow": "Our Founder's Story",
+    "headline": "Someone Believed in Me. Now It's My Turn.",
+    "pull": "Without that opportunity, I don't know where I'd be today.",
+    "body1": "Growing up, I was given the opportunity to be a sponsored athlete. Someone believed in me before I believed in myself. Without that opportunity, I don't know where I'd be today.",
+    "body2": "As a mom, I'm able to give that same opportunity to my son. I watch him light up when he steps onto the field. I also realize not many parents have that same opportunity with their children. I think about the kids sitting on the sidelines, hoping for a chance to play.",
+    "body3": "I wanted to be that bridge for them, because no child should have to give up on their dreams because of financial barriers. Please join me. It costs $4,000 to fully fund one athlete's year, and together we can help the next child say yes.",
+    "signature": "Suly Valdes",
+    "role": "Founder",
+    "cta": "Join Me",
+    "ctaUrl": "#give"
   },
   "journey": {
     "eyebrow": "International Program",
