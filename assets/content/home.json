@@ -6,6 +6,7 @@
     "mission": "The Mission",
     "journey": "The Journey",
     "give": "Give",
+    "sponsor": "Sponsor",
     "support": "Need Support?",
     "donateLabel": "Donate Now",
     "donateUrl": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
@@ -38,7 +39,14 @@
   "give": {
     "eyebrow": "Make an Impact",
     "headline": "Join the Team. Make an Impact.",
-    "body": "Choose how you want to empower the next generation of Jags. Every contribution directly funds sports access, equipment, and character-building opportunities.",
+    "body": "It costs $4,000 to fully fund one youth athlete for a year. That covers tuition, uniforms, gear, and travel. Our 2027 goal is $100,000, which funds about 25 athletes. Every contribution directly funds sports access, equipment, and character-building opportunities.",
+    "costAmount": "$4,000",
+    "costTitle": "One athlete, one year",
+    "costBody": "Fully funds one youth athlete for a year, covering tuition, uniforms, gear, and travel.",
+    "goalAmount": "$100,000",
+    "goalTitle": "2027 scholarship goal",
+    "goalBody": "Funds about 25 youth athletes for a full year across Ocala and Marion County.",
+    "donateLead": "Prefer to give a smaller amount? Choose a donation below, or pick a sponsorship tier to fund an athlete for a season or a full year.",
     "tiers": [
       {
         "amount": "$25",
@@ -57,7 +65,7 @@
       {
         "amount": "$100",
         "name": "Season Pass",
-        "body": "Sponsors a full season registration fee and regional travel expenses for one deserving local athlete.",
+        "body": "Helps cover registration and regional travel costs that keep a deserving local athlete on the field.",
         "cta": "Donate $100",
         "url": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
       },
@@ -70,6 +78,49 @@
       }
     ]
   },
+  "sponsor": {
+    "eyebrow": "Sponsorship Tiers",
+    "headline": "Sponsor a Youth Athlete.",
+    "body": "Put your name behind a young athlete in Ocala and Marion County. $4,000 sponsors one youth athlete for a full year. $2,000 sponsors one youth athlete for one season. Our 2027 goal of $100,000 funds about 25 athletes.",
+    "inkind": "In-kind and product support is also welcome. Email flyfitjags@gmail.com or use the form below to talk with us about a partnership.",
+    "tiers": [
+      {
+        "amount": "$12,000",
+        "name": "Champion",
+        "body": "Sponsors 3 youth athletes for a full year, covering tuition, uniforms, gear, and travel.",
+        "cta": "Sponsor $12,000",
+        "url": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
+      },
+      {
+        "amount": "$4,000",
+        "name": "Full-Year Athlete",
+        "body": "Sponsors 1 youth athlete for a full year, covering tuition, uniforms, gear, and travel.",
+        "cta": "Sponsor $4,000",
+        "url": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
+      },
+      {
+        "amount": "$2,000",
+        "name": "Season Sponsor",
+        "body": "Sponsors 1 youth athlete for one season.",
+        "cta": "Sponsor $2,000",
+        "url": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
+      },
+      {
+        "amount": "$1,000",
+        "name": "Community Partner",
+        "body": "Supports youth athlete scholarships for tuition, uniforms, gear, and travel.",
+        "cta": "Sponsor $1,000",
+        "url": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
+      },
+      {
+        "amount": "$500",
+        "name": "Friend of the Jags",
+        "body": "Helps keep a young athlete on the field with the support families need to say yes to sports.",
+        "cta": "Sponsor $500",
+        "url": "https://buy.stripe.com/00w9ATbknfpf719evu2kw00"
+      }
+    ]
+  },
   "ways": {
     "eyebrow": "Get Involved",
     "headline": "More Than One Way In.",
@@ -77,7 +128,7 @@
     "cards": [
       {
         "title": "Sponsor a Player",
-        "body": "Back a local athlete for a full season, or put your business behind a team. We'll show you exactly where every dollar lands.",
+        "body": "Sponsor one youth athlete for a full year at $4,000, or for one season at $2,000. Put your business behind a team. We'll show you exactly where every dollar lands.",
         "cta": "Partner With Us"
       },
       {
